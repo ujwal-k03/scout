@@ -1,0 +1,9 @@
+# Secrets — never commit
+.env
+
+# Source corpus is local-only (and may be large / non-public)
+/docs/
+
+# Go build output
+/scout
+*.test
